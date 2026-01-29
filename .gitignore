@@ -1,0 +1,71 @@
+# --- Environment & Secrets ---
+.env
+.env.*
+MODAL_TOKEN_ID
+MODAL_TOKEN_SECRET
+
+# --- Python / Virtual Environments ---
+venv/
+.venv/
+env/
+ENV/
+bin/
+lib/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Django Specific ---
+db.sqlite3
+db.sqlite3-journal
+media/
+static_root/
+staticfiles/
+*.log
+celerybeat-schedule
+
+# --- FastAPI / Modal Specific ---
+.modal/
+.webassets-cache
+instance/
+*.pid
+
+# --- Machine Learning & Audio ---
+# Ignore downloaded Whisper models (Faster-Whisper usually stores them here or in ~/.cache)
+models/
+whisper_models/
+# Ignore audio test files
+*.mp3
+*.wav
+*.m4a
+*.flac
+test_audio/
+
+# --- IDEs & Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+.settings/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db

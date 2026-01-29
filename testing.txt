@@ -1,0 +1,17 @@
+wget -O test_audio.mp3 http://www.moviesoundclips.net/movies1/darkknightrises/darkness.mp3
+wget -O test_audio.wav https://github.com/ggerganov/whisper.cpp/raw/master/samples/jfk.wav
+
+
+curl -X 'POST' \
+  'https://ajitmp--faster-whisper-api-api.modal.run/transcribe' \
+  -H 'accept: application/json' \
+  -H 'Content-Type: multipart/form-data' \
+  -F 'file=@test_audio.mp3;type=audio/mpeg'
+
+##  with webhook
+
+curl -X 'POST' \
+  'https://ajitmp--faster-whisper-webhook-api-api.modal.run/transcribe' \
+  -F 'file=@test_audio.mp3' \
+  -F 'callback_url=http://your-django-server.com/api/whisper-callback/' \
+  -F 'request_id=user_audio_123'
